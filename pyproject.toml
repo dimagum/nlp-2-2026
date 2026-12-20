@@ -9,9 +9,11 @@ authors = [
 requires-python = ">=3.12"
 dependencies = [
     "ipykernel>=7.4.0",
+    "ipython>=9.19.1",
     "jupyter>=1.1.1",
     "matplotlib>=3.11.2",
     "numpy>=2.5.5",
+    "statistics>=1.0.3.5",
     "tokenizers>=0.23.3",
     "torch>=2.16.0",
     "transformers>=5.27.1",
